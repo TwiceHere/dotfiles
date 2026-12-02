@@ -4,5 +4,7 @@ update:
     nix flake update
 switch:
     sudo nixos-rebuild switch --flake .#{{host}}
+upgrade:
+    nix flake update && sudo nixos-rebuild switch --flake .#{{host}}
 clean:
     sudo nix-collect-garbage -d

@@ -6,5 +6,7 @@ switch:
     home-manager switch --flake .#{{host}}
 switch-backup:
     home-manager switch --flake .#{{host}} -b backup
+upgrade:
+    nix flake update && home-manager switch --flake .#{{host}}
 clean:
     nix-collect-garbage -d

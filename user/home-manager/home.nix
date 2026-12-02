@@ -35,6 +35,7 @@
     devenv
     grim
     slurp
+    tesseract
     jq
     tree
     sd

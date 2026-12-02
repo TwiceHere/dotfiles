@@ -17,7 +17,7 @@
         owner = "clnhub";
         repo = "rtl8192eu-linux";
         rev = "5.11.2.3";
-        hash = "sha256-ZlUOT4i2pfQxUgKASVQX14B7vj+WY8RzwRSk0l4k+DE=";
+        hash = "sha256-saBIPdsSFpdeqXwrZtUXIWRPcc7zZ6ywqdnbibRRqmw=";
       };
 
       hardeningDisable = ["pic" "format"];

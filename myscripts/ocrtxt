@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Guard slurp so pressing Escape exits cleanly without passing empty geometry to grim
+GEOM=$(slurp) || exit 0
+
+# Note the leading slash in 2>/dev/null
+TEXT=$(grim -g "$GEOM" - | tesseract stdin stdout --psm 6 2>/dev/null)
+
+if [[ -n "$TEXT" ]]; then
+  printf "%s" "$TEXT" | wl-copy
+  notify-send "OCR Copied" "$TEXT"
+else
+  notify-send "OCR Failed" "No readable text detected."
+fi
