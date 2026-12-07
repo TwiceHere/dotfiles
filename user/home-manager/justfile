@@ -10,3 +10,5 @@ upgrade:
     nix flake update && home-manager switch --flake .#{{host}}
 clean:
     nix-collect-garbage -d
+rollback:
+    home-manager switch --rollback

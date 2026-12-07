@@ -65,4 +65,7 @@
   #     stdenv.cc
   #   ];
   # };
+  # services.udev.extraRules = ''
+  #   KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="36b0", ATTRS{idProduct}=="302e", MODE:="0660", TAG+="uaccess"
+  # '';
 }

@@ -7,7 +7,7 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    # nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-26.11";
 
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake";
@@ -36,16 +36,16 @@
     lazyvim,
     zen-browser,
     helix,
-    # nixpkgs-stable,
+    nixpkgs-stable,
     # helium-flake,
     ...
   }: let
     system = "x86_64-linux";
     pkgs = nixpkgs.legacyPackages.${system};
-    # pkgs-stable = import nixpkgs-stable {
-    #   inherit system;
-    #   config.allowUnfree = true;
-    # };
+    pkgs-stable = import nixpkgs-stable {
+      inherit system;
+      # config.allowUnfree = true;
+    };
   in {
     homeConfigurations.knull = home-manager.lib.homeManagerConfiguration {
       inherit pkgs;
@@ -53,7 +53,7 @@
         inherit silentSDDM;
         inherit zen-browser;
         inherit helix;
-        # inherit pkgs-stable;
+        inherit pkgs-stable;
         # inherit helium-flake;
       };
       modules = [
@@ -74,7 +74,7 @@
         ./modules/misc.nix
         ./modules/helix.nix
         ./modules/webapps.nix
-        # ./modules/stable_packages.nix
+        ./modules/stable_packages.nix
 
         #./modules/silentddm.nix
         # ./modules/fonts.nix

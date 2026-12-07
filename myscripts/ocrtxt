@@ -9,7 +9,7 @@ TEXT=$(grim -g "$GEOM" - | tesseract stdin stdout --psm 6 2>/dev/null)
 
 if [[ -n "$TEXT" ]]; then
   printf "%s" "$TEXT" | wl-copy
-  notify-send "OCR Copied" "$TEXT"
+  # notify-send "OCR Copied" "$TEXT"
 else
   notify-send "OCR Failed" "No readable text detected."
 fi

@@ -149,4 +149,26 @@
   # Before changing this value read the documentation for this option
   # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
   system.stateVersion = "25.11"; # Did you read the comment?
+
+  # services.udev.packages = [
+  #   (pkgs.writeTextFile {
+  #     name = "urx-udev-rules";
+  #     text = ''
+  #       KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="36b0", ATTRS{idProduct}=="302e", MODE:="0660", TAG+="uaccess"
+  #     '';
+  #     destination = "/etc/udev/rules.d/50-urx-hub.rules";
+  #   })
+  # ];
+
+  # services.udev.packages = [
+  #   (pkgs.writeTextFile {
+  #     name = "urx-hub-udev-rules";
+  #     destination = "/etc/udev/rules.d/70-urx-hub.rules";
+  #     text = ''
+  #       # URX Core65
+  #       KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="36b0", ATTRS{idProduct}=="302e", MODE="0660", TAG+="uaccess"
+  #       KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="36b0", ATTRS{idProduct}=="3131", MODE="0660", TAG+="uaccess"
+  #     '';
+  #   })
+  # ];
 }

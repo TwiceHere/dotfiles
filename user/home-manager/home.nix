@@ -21,7 +21,6 @@
     eza
     tealdeer
     cargo
-    localsend
     usbutils
     brave
     librewolf
