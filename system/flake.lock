@@ -2,11 +2,11 @@
   "nodes": {
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1796541329,
+        "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
         "type": "github"
       },
       "original": {
@@ -18,11 +18,11 @@
     },
     "nixpkgs-stable": {
       "locked": {
-        "lastModified": 1796497007,
-        "narHash": "sha256-OLXAYm7X3o5DT6GcQrD/RzZ5EzR1gPrAja/KVTvVoYI=",
+        "lastModified": 1796799557,
+        "narHash": "sha256-rrW2cA6jM5VYd2NOOsqf+MhcY+SbEPWKqzGN5HQ7pIY=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "3c1b4aef12b6d7161428c0a4caf721a9ebc69277",
+        "rev": "1a679097240bd2402722c2ee3340320ee9b770c5",
         "type": "github"
       },
       "original": {
@@ -50,11 +50,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796582216,
-        "narHash": "sha256-bnb2z6BLFjnlg7gnnVTHKgpLlskL84uEVk//5+IFAVk=",
+        "lastModified": 1796861576,
+        "narHash": "sha256-RBthKsVMFYaEIMI8bhb+If8xn/yqwkOYuZlzLiy2Dxw=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "6025fe656ae5252df03e668aa072f4f1b9a13b5c",
+        "rev": "3de8094d7c4f661f37e621e64280766887f91d39",
         "type": "github"
       },
       "original": {

@@ -148,7 +148,7 @@ binds {
     Mod+B { spawn "noctalia" "msg" "bar-toggle"; }
     Mod+Ctrl+H { spawn "noctalia" "msg" "panel-toggle" "session"; }
     Mod+Ctrl+L { spawn "noctalia" "msg" "session" "lock"; }
-    Mod+Ctrl+W { spawn "noctalia" "msg" "panel-toggle" "wallpaper"; }
+    Mod+W { spawn "noctalia" "msg" "panel-toggle" "wallpaper"; }
     Mod+V { spawn "noctalia" "msg" "panel-toggle" "clipboard"; }
     Ctrl+Alt+N { spawn "noctalia" "msg" "nightlight-force-toggle"; }
 
